@@ -1,0 +1,14 @@
+{
+  "name": "daily-appstore-breakouts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automated daily App Store breakout indie apps and 1-2 star user pain point briefs powered by asoapi.dev",
+  "scripts": {
+    "generate": "node scripts/generate-daily.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
