@@ -10,10 +10,10 @@ Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-07 Brief →](./repor
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [Monkey Live Photo Video](https://apps.apple.com/us/app/monkey-live-photo-video/id6831966516?uo=4) | Photo & Video | #51 (+25) | 1.00★ (2) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #49 (-3) | 4.33★ (6) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [LocationLab](https://apps.apple.com/us/app/locationlab/id6800266871?uo=4) | Developer Tools | #31 (+22) | 4.47★ (15) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [AnkiMobile Flashcards](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387?uo=4) | Education | #55 (-2) | 3.92★ (2,526) | Confusing UI & Forced Redesigns (58.5%) |
+| 1 | Breakout Solo / Indie | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #49 (-3) | 4.33★ (6) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [LocationLab](https://apps.apple.com/us/app/locationlab/id6800266871?uo=4) | Developer Tools | #31 (+22) | 4.47★ (15) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [MLXHub: Local AI & LLM Server](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144?uo=4) | Developer Tools | #78 | 4.27★ (15) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #90 (+7) | 3.36★ (78) | Aggressive Paywall & Pricing (52.6%) |
 | 5 | Cash Cow with Pain | [Phone Tracker: Family Finder](https://apps.apple.com/us/app/phone-tracker-family-finder/id6807374312?uo=4) | Lifestyle | #43 (-2) | 4.30★ (725) | Aggressive Paywall & Pricing (41.7%) |
 
 ## Run This on Any Competitor in 30 Seconds
