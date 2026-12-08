@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-07
+## Latest Issue: 2026-12-08
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-07 Brief →](./reports/2026-12/2026-12-07.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-08 Brief →](./reports/2026-12/2026-12-08.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #49 (-3) | 4.33★ (6) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [LocationLab](https://apps.apple.com/us/app/locationlab/id6800266871?uo=4) | Developer Tools | #31 (+22) | 4.47★ (15) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [MLXHub: Local AI & LLM Server](https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144?uo=4) | Developer Tools | #78 | 4.27★ (15) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #90 (+7) | 3.36★ (78) | Aggressive Paywall & Pricing (52.6%) |
-| 5 | Cash Cow with Pain | [Phone Tracker: Family Finder](https://apps.apple.com/us/app/phone-tracker-family-finder/id6807374312?uo=4) | Lifestyle | #43 (-2) | 4.30★ (725) | Aggressive Paywall & Pricing (41.7%) |
+| 1 | Breakout Solo / Indie | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #40 (+9) | 3.50★ (6) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [LocationLab](https://apps.apple.com/us/app/locationlab/id6800266871?uo=4) | Developer Tools | #27 (+4) | 4.47★ (15) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [GitSync.md: Git Client](https://apps.apple.com/us/app/gitsync-md-git-client/id6758960270?uo=4) | Developer Tools | #48 (+17) | 4.82★ (17) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [Surge 6](https://apps.apple.com/us/app/surge-6/id1442620678?uo=4) | Developer Tools | #6 | 4.08★ (1,050) | Aggressive Paywall & Pricing (23.5%) |
+| 5 | Cash Cow with Pain | [Phone Tracker: Family Finder](https://apps.apple.com/us/app/phone-tracker-family-finder/id6807374312?uo=4) | Lifestyle | #43 | 4.30★ (742) | Aggressive Paywall & Pricing (41.7%) |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-08 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-08.md)
 - [2026-12-07 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-07.md)
 
 ---
