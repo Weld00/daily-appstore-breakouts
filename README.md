@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-14
+## Latest Issue: 2026-12-15
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-14 Brief →](./reports/2026-12/2026-12-14.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-15 Brief →](./reports/2026-12/2026-12-15.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [gyokuro](https://apps.apple.com/us/app/gyokuro/id6767816893?uo=4) | Developer Tools | #40 | 3.00★ (1) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [NaviMax Maps](https://apps.apple.com/us/app/navimax-maps/id6815315012?uo=4) | Productivity | #39 (+47) | 1.00★ (1) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [AppScope: App Sales & Revenue](https://apps.apple.com/us/app/appscope-app-sales-revenue/id6795971754?uo=4) | Developer Tools | #43 | 4.40★ (5) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [Once: Chat & Connect App](https://apps.apple.com/us/app/once-chat-connect-app/id1489440748?uo=4) | Lifestyle | #12 | 3.86★ (58,642) | Aggressive Paywall & Pricing (62.6%) |
-| 5 | Cash Cow with Pain | [AnkiMobile Flashcards](https://apps.apple.com/us/app/ankimobile-flashcards/id373493387?uo=4) | Education | #56 (-2) | 3.92★ (2,528) | Confusing UI & Forced Redesigns (58.5%) |
+| 1 | Breakout Solo / Indie | [CyberMap IPSTSO](https://apps.apple.com/us/app/cybermap-ipstso/id6804231478?uo=4) | Developer Tools | #36 | N/A★ (0) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [NetScanner - HTTP Catcher](https://apps.apple.com/us/app/netscanner-http-catcher/id6760716921?uo=4) | Developer Tools | #67 | 3.00★ (4) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [AppScope: App Sales & Revenue](https://apps.apple.com/us/app/appscope-app-sales-revenue/id6795971754?uo=4) | Developer Tools | #93 (-50) | 4.25★ (4) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [Roomster](https://apps.apple.com/us/app/roomster/id1045548013?uo=4) | Lifestyle | #80 (-4) | 3.97★ (22,088) | Aggressive Paywall & Pricing (57.1%) |
+| 5 | Cash Cow with Pain | [Pyto IDE](https://apps.apple.com/us/app/pyto-ide/id1436650069?uo=4) | Developer Tools | #70 (+11) | 3.40★ (170) | Aggressive Paywall & Pricing (47.8%) |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-15 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-15.md)
 - [2026-12-14 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-14.md)
 - [2026-12-13 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-13.md)
 - [2026-12-12 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-12.md)
