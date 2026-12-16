@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-15
+## Latest Issue: 2026-12-16
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-15 Brief →](./reports/2026-12/2026-12-15.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-16 Brief →](./reports/2026-12/2026-12-16.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [CyberMap IPSTSO](https://apps.apple.com/us/app/cybermap-ipstso/id6804231478?uo=4) | Developer Tools | #36 | N/A★ (0) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [NetScanner - HTTP Catcher](https://apps.apple.com/us/app/netscanner-http-catcher/id6760716921?uo=4) | Developer Tools | #67 | 3.00★ (4) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [AppScope: App Sales & Revenue](https://apps.apple.com/us/app/appscope-app-sales-revenue/id6795971754?uo=4) | Developer Tools | #93 (-50) | 4.25★ (4) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [Roomster](https://apps.apple.com/us/app/roomster/id1045548013?uo=4) | Lifestyle | #80 (-4) | 3.97★ (22,088) | Aggressive Paywall & Pricing (57.1%) |
-| 5 | Cash Cow with Pain | [Pyto IDE](https://apps.apple.com/us/app/pyto-ide/id1436650069?uo=4) | Developer Tools | #70 (+11) | 3.40★ (170) | Aggressive Paywall & Pricing (47.8%) |
+| 1 | Breakout Solo / Indie | [TDLiDAR](https://apps.apple.com/us/app/tdlidar/id6760954732?uo=4) | Developer Tools | #69 (+14) | 4.27★ (11) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [Digital Neon Night Clock](https://apps.apple.com/us/app/digital-neon-night-clock/id6757998015?uo=4) | Developer Tools | #34 (+14) | 4.65★ (17) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #41 (+40) | 2.75★ (20) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [Blink Shell, Build & Code](https://apps.apple.com/us/app/blink-shell-build-code/id1594898306?uo=4) | Developer Tools | #10 (-1) | 3.11★ (434) | Small Studio |
+| 5 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #100 (-8) | 3.35★ (79) | High Indie Signal |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-16 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-16.md)
 - [2026-12-15 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-15.md)
 - [2026-12-14 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-14.md)
 - [2026-12-13 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-13.md)
