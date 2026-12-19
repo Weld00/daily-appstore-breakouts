@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-18
+## Latest Issue: 2026-12-19
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-18 Brief →](./reports/2026-12/2026-12-18.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-19 Brief →](./reports/2026-12/2026-12-19.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [Antigravity: Mobile Editor](https://apps.apple.com/us/app/antigravity-mobile-editor/id6821066394?uo=4) | Developer Tools | #75 (-41) | 1.00★ (1) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [Vanta: Local AI & Self-Hosted](https://apps.apple.com/us/app/vanta-local-ai-self-hosted/id6758898098?uo=4) | Developer Tools | #59 (+33) | 4.75★ (8) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [Jupyter Notebook - JuCode](https://apps.apple.com/us/app/jupyter-notebook-jucode/id6753707203?uo=4) | Developer Tools | #34 (+26) | 4.47★ (17) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #77 | 3.33★ (80) | High Indie Signal |
-| 5 | Cash Cow with Pain | [AI Video Generator - Vixel](https://apps.apple.com/us/app/ai-video-generator-vixel/id6756965785?uo=4) | Photo & Video | #77 (+15) | 3.53★ (3,781) | High Indie Signal |
+| 1 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #62 | 1.27★ (11) | Missing Core Features & Export (70%) |
+| 2 | Breakout Solo / Indie | [TDLiDAR](https://apps.apple.com/us/app/tdlidar/id6760954732?uo=4) | Developer Tools | #84 | 4.27★ (11) | "It’s an interesting app, but everything is paywalled outside of basic ..." |
+| 3 | Breakout Solo / Indie | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #49 (+3) | 2.67★ (21) | Aggressive Paywall & Pricing (50%) |
+| 4 | Cash Cow with Pain | [AI Video Generator - Vixel](https://apps.apple.com/us/app/ai-video-generator-vixel/id6756965785?uo=4) | Photo & Video | #68 (+9) | 3.53★ (3,781) | Aggressive Paywall & Pricing (50.7%) |
+| 5 | Cash Cow with Pain | [Provideo:Vlog & Video Maker](https://apps.apple.com/us/app/provideo-vlog-video-maker/id6756776435?uo=4) | Graphics & Design | #16 | 4.21★ (413) | Aggressive Paywall & Pricing (50%) |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-19 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-19.md)
 - [2026-12-18 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-18.md)
 - [2026-12-17 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-17.md)
 - [2026-12-16 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-16.md)
