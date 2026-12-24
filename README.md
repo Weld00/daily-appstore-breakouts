@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-23
+## Latest Issue: 2026-12-24
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-23 Brief →](./reports/2026-12/2026-12-23.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-24 Brief →](./reports/2026-12/2026-12-24.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [SUPAADMIN for Supabase](https://apps.apple.com/us/app/supaadmin-for-supabase/id6768007081?uo=4) | Developer Tools | #35 (+55) | 5.00★ (6) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #46 (+5) | 2.72★ (25) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [FamiGuru](https://apps.apple.com/us/app/famiguru/id6786586973?uo=4) | Lifestyle | #55 (-4) | 1.80★ (25) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #62 (+19) | 3.33★ (80) | High Indie Signal |
-| 5 | Cash Cow with Pain | [Once: Chat & Connect App](https://apps.apple.com/us/app/once-chat-connect-app/id1489440748?uo=4) | Lifestyle | #14 | 3.86★ (59,029) | Established |
+| 1 | Breakout Solo / Indie | [GLab — Client for GitLab](https://apps.apple.com/us/app/glab-client-for-gitlab/id6772132185?uo=4) | Developer Tools | #43 (+39) | 4.60★ (10) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [TDLiDAR](https://apps.apple.com/us/app/tdlidar/id6760954732?uo=4) | Developer Tools | #88 | 4.27★ (11) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [FamiGuru](https://apps.apple.com/us/app/famiguru/id6786586973?uo=4) | Lifestyle | #60 (-5) | 1.74★ (27) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [AI Video Generator - Vixel](https://apps.apple.com/us/app/ai-video-generator-vixel/id6756965785?uo=4) | Photo & Video | #99 | 3.53★ (3,780) | High Indie Signal |
+| 5 | Cash Cow with Pain | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #44 (+2) | 3.78★ (50) | Solo / Individual Dev |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-24 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-24.md)
 - [2026-12-23 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-23.md)
 - [2026-12-22 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-22.md)
 - [2026-12-21 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-21.md)
