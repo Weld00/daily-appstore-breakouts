@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-25
+## Latest Issue: 2026-12-26
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-25 Brief →](./reports/2026-12/2026-12-25.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-26 Brief →](./reports/2026-12/2026-12-26.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [Vanta: Local AI & Self-Hosted](https://apps.apple.com/us/app/vanta-local-ai-self-hosted/id6758898098?uo=4) | Developer Tools | #42 (+44) | 4.67★ (9) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [TDLiDAR](https://apps.apple.com/us/app/tdlidar/id6760954732?uo=4) | Developer Tools | #70 (+18) | 4.27★ (11) | "It’s an interesting app, but everything is paywalled outside of basic ..." |
-| 3 | Breakout Solo / Indie | [FamiGuru](https://apps.apple.com/us/app/famiguru/id6786586973?uo=4) | Lifestyle | #54 (+6) | 1.74★ (27) | Aggressive Paywall & Pricing (75%) |
-| 4 | Cash Cow with Pain | [Uptime Kuma Manager](https://apps.apple.com/us/app/uptime-kuma-manager/id6446004887?uo=4) | Developer Tools | #81 (+16) | 4.11★ (44) | Aggressive Paywall & Pricing (33.3%) |
-| 5 | Cash Cow with Pain | [HiWall: DIY Wallpaper Maker](https://apps.apple.com/us/app/hiwall-diy-wallpaper-maker/id6825160013?uo=4) | Graphics & Design | #100 | 3.25★ (32) | Solo / Individual Dev |
+| 1 | Breakout Solo / Indie | [RoTerminal](https://apps.apple.com/us/app/roterminal/id6830822244?uo=4) | Developer Tools | #72 | 5.00★ (4) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [Digital Neon Night Clock](https://apps.apple.com/us/app/digital-neon-night-clock/id6757998015?uo=4) | Developer Tools | #45 (+22) | 4.68★ (19) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [Vibecode AI Website Builder](https://apps.apple.com/us/app/vibecode-ai-website-builder/id6755731546?uo=4) | Developer Tools | #78 (+18) | 1.95★ (19) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [AI Video Generator - Vixel](https://apps.apple.com/us/app/ai-video-generator-vixel/id6756965785?uo=4) | Photo & Video | #80 (+5) | 3.53★ (3,781) | Aggressive Paywall & Pricing (50.7%) |
+| 5 | Cash Cow with Pain | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #61 (-1) | 3.54★ (50) | Solo / Individual Dev |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-26 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-26.md)
 - [2026-12-25 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-25.md)
 - [2026-12-24 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-24.md)
 - [2026-12-23 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-23.md)
