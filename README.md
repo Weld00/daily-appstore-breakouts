@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-26
+## Latest Issue: 2026-12-27
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-26 Brief →](./reports/2026-12/2026-12-26.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-27 Brief →](./reports/2026-12/2026-12-27.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [RoTerminal](https://apps.apple.com/us/app/roterminal/id6830822244?uo=4) | Developer Tools | #72 | 5.00★ (4) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [Digital Neon Night Clock](https://apps.apple.com/us/app/digital-neon-night-clock/id6757998015?uo=4) | Developer Tools | #45 (+22) | 4.68★ (19) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [Vibecode AI Website Builder](https://apps.apple.com/us/app/vibecode-ai-website-builder/id6755731546?uo=4) | Developer Tools | #78 (+18) | 1.95★ (19) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [AI Video Generator - Vixel](https://apps.apple.com/us/app/ai-video-generator-vixel/id6756965785?uo=4) | Photo & Video | #80 (+5) | 3.53★ (3,781) | Aggressive Paywall & Pricing (50.7%) |
-| 5 | Cash Cow with Pain | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #61 (-1) | 3.54★ (50) | Solo / Individual Dev |
+| 1 | Breakout Solo / Indie | [00Widget: Agent Status](https://apps.apple.com/us/app/00widget-agent-status/id6764778433?uo=4) | Developer Tools | #52 | N/A★ (0) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #60 (+14) | 4.25★ (4) | Missing Core Features & Export (72.7%) |
+| 3 | Breakout Solo / Indie | [Vanta: Local AI & Self-Hosted](https://apps.apple.com/us/app/vanta-local-ai-self-hosted/id6758898098?uo=4) | Developer Tools | #43 (+37) | 4.67★ (9) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [Higgsfield: AI Video Maker・](https://apps.apple.com/us/app/higgsfield-ai-video-maker/id6827161500?uo=4) | Photo & Video | #92 (-5) | 4.17★ (552) | Aggressive Paywall & Pricing (40.4%) |
+| 5 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #79 (-4) | 3.33★ (80) | Aggressive Paywall & Pricing (52.4%) |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-27 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-27.md)
 - [2026-12-26 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-26.md)
 - [2026-12-25 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-25.md)
 - [2026-12-24 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-24.md)

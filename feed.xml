@@ -5,7 +5,14 @@
     <link>https://github.com/Weld00/daily-appstore-breakouts</link>
     <description>Automated daily App Store breakout indie apps and 1-2 star user pain points powered by asoapi.dev</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:50:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:42:49 GMT</lastBuildDate>
+    <item>
+      <title>App Store Breakout &amp; Pain-Point Brief — 2026-12-27</title>
+      <link>https://github.com/Weld00/daily-appstore-breakouts/blob/main/reports/2026-12/2026-12-27.md</link>
+      <guid isPermaLink="true">https://github.com/Weld00/daily-appstore-breakouts/blob/main/reports/2026-12/2026-12-27.md</guid>
+      <pubDate>Sun, 27 Dec 2026 00:15:00 GMT</pubDate>
+      <description>1. 00Widget: Agent Status — Breakout Solo / Indie | 2. Silbo: Daily Language Widgets — Breakout Solo / Indie | 3. Vanta: Local AI &amp; Self-Hosted — Breakout Solo / Indie | 4. Higgsfield: AI Video Maker・ — Cash Cow with Pain | 5. Hammer Elite — Cash Cow with Pain</description>
+    </item>
     <item>
       <title>App Store Breakout &amp; Pain-Point Brief — 2026-12-26</title>
       <link>https://github.com/Weld00/daily-appstore-breakouts/blob/main/reports/2026-12/2026-12-26.md</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://github.com/Weld00/daily-appstore-breakouts/blob/main/reports/2026-12/2026-12-08.md</guid>
       <pubDate>Tue, 08 Dec 2026 00:15:00 GMT</pubDate>
       <description>1. Openart AI Art &amp; Video Maker — Breakout Solo / Indie | 2. LocationLab — Breakout Solo / Indie | 3. GitSync.md: Git Client — Breakout Solo / Indie | 4. Surge 6 — Cash Cow with Pain | 5. Phone Tracker: Family Finder — Cash Cow with Pain</description>
-    </item>
-    <item>
-      <title>App Store Breakout &amp; Pain-Point Brief — 2026-12-07</title>
-      <link>https://github.com/Weld00/daily-appstore-breakouts/blob/main/reports/2026-12/2026-12-07.md</link>
-      <guid isPermaLink="true">https://github.com/Weld00/daily-appstore-breakouts/blob/main/reports/2026-12/2026-12-07.md</guid>
-      <pubDate>Mon, 07 Dec 2026 00:15:00 GMT</pubDate>
-      <description>1. Openart AI Art &amp; Video Maker — Breakout Solo / Indie | 2. LocationLab — Breakout Solo / Indie | 3. MLXHub: Local AI &amp; LLM Server — Breakout Solo / Indie | 4. Hammer Elite — Cash Cow with Pain | 5. Phone Tracker: Family Finder — Cash Cow with Pain</description>
     </item>
   </channel>
 </rss>
