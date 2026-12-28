@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-27
+## Latest Issue: 2026-12-28
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-27 Brief →](./reports/2026-12/2026-12-27.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-28 Brief →](./reports/2026-12/2026-12-28.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [00Widget: Agent Status](https://apps.apple.com/us/app/00widget-agent-status/id6764778433?uo=4) | Developer Tools | #52 | N/A★ (0) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #60 (+14) | 4.25★ (4) | Missing Core Features & Export (72.7%) |
-| 3 | Breakout Solo / Indie | [Vanta: Local AI & Self-Hosted](https://apps.apple.com/us/app/vanta-local-ai-self-hosted/id6758898098?uo=4) | Developer Tools | #43 (+37) | 4.67★ (9) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [Higgsfield: AI Video Maker・](https://apps.apple.com/us/app/higgsfield-ai-video-maker/id6827161500?uo=4) | Photo & Video | #92 (-5) | 4.17★ (552) | Aggressive Paywall & Pricing (40.4%) |
-| 5 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #79 (-4) | 3.33★ (80) | Aggressive Paywall & Pricing (52.4%) |
+| 1 | Breakout Solo / Indie | [Frama: HTML Viewer & Reader](https://apps.apple.com/us/app/frama-html-viewer-reader/id6834821935?uo=4) | Developer Tools | #63 | 3.67★ (3) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [Tracer - inspect https traffic](https://apps.apple.com/us/app/tracer-inspect-https-traffic/id6788840279?uo=4) | Developer Tools | #11 | 4.25★ (4) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #58 (+2) | 4.25★ (4) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [FamiGuru](https://apps.apple.com/us/app/famiguru/id6786586973?uo=4) | Lifestyle | #53 (+6) | 1.70★ (30) | Solo / Individual Dev |
+| 5 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #75 (+4) | 3.35★ (81) | High Indie Signal |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-28 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-28.md)
 - [2026-12-27 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-27.md)
 - [2026-12-26 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-26.md)
 - [2026-12-25 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-25.md)
