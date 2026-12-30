@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-29
+## Latest Issue: 2026-12-30
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-29 Brief →](./reports/2026-12/2026-12-29.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-30 Brief →](./reports/2026-12/2026-12-30.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [AI App Builder - builder77](https://apps.apple.com/us/app/ai-app-builder-builder77/id6822063521?uo=4) | Developer Tools | #52 | N/A★ (0) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [Tracer - inspect https traffic](https://apps.apple.com/us/app/tracer-inspect-https-traffic/id6788840279?uo=4) | Developer Tools | #31 (-20) | 4.25★ (4) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #64 (-6) | 3.75★ (8) | Solo / Individual Dev |
-| 4 | Cash Cow with Pain | [FamiGuru](https://apps.apple.com/us/app/famiguru/id6786586973?uo=4) | Lifestyle | #52 (+1) | 1.70★ (30) | Solo / Individual Dev |
-| 5 | Cash Cow with Pain | [Openart AI Art & Video Maker](https://apps.apple.com/us/app/openart-ai-art-video-maker/id6814438343?uo=4) | Graphics & Design | #49 (-1) | 3.73★ (70) | Solo / Individual Dev |
+| 1 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #55 (+9) | 3.75★ (8) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [TDLiDAR](https://apps.apple.com/us/app/tdlidar/id6760954732?uo=4) | Developer Tools | #57 | 4.27★ (11) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [Digital Neon Night Clock](https://apps.apple.com/us/app/digital-neon-night-clock/id6757998015?uo=4) | Developer Tools | #31 (+26) | 4.65★ (20) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [FamiGuru](https://apps.apple.com/us/app/famiguru/id6786586973?uo=4) | Lifestyle | #54 (-2) | 1.70★ (30) | Solo / Individual Dev |
+| 5 | Cash Cow with Pain | [Hammer Elite](https://apps.apple.com/us/app/hammer-elite/id6763444186?uo=4) | Finance | #84 (-6) | 3.35★ (81) | High Indie Signal |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2026-12-30 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-30.md)
 - [2026-12-29 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-29.md)
 - [2026-12-28 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-28.md)
 - [2026-12-27 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-27.md)
