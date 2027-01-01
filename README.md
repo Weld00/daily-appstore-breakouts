@@ -4,17 +4,17 @@ Automated daily intelligence for **indie app builders**: every day at `00:15 UTC
 
 [![Auto-Updated Daily](https://img.shields.io/badge/Updated-Daily%20via%20GitHub%20Actions-1D4ED8)](./.github/workflows/daily.yml) [![Open ASO CLI](https://img.shields.io/badge/CLI%20%26%20Skill-open--aso-0E7490)](https://github.com/Weld00/open-aso) [![RSS Feed](https://img.shields.io/badge/RSS-feed.xml-B45309)](./feed.xml)
 
-## Latest Issue: 2026-12-31
+## Latest Issue: 2027-01-01
 
-Full teardowns & verbatim 1–2★ quotes: **[Read 2026-12-31 Brief →](./reports/2026-12/2026-12-31.md)**
+Full teardowns & verbatim 1–2★ quotes: **[Read 2027-01-01 Brief →](./reports/2027-01/2027-01-01.md)**
 
 | # | Bucket | App | Category | Rank (7d) | Rating | Top Pain / Opportunity |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | Breakout Solo / Indie | [Nextpad++](https://apps.apple.com/us/app/nextpad/id6787238415?uo=4) | Developer Tools | #64 (+22) | 5.00★ (7) | Solo / Individual Dev |
-| 2 | Breakout Solo / Indie | [SUPAADMIN for Supabase](https://apps.apple.com/us/app/supaadmin-for-supabase/id6768007081?uo=4) | Developer Tools | #71 (-46) | 5.00★ (7) | Solo / Individual Dev |
-| 3 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #46 (+9) | 3.25★ (8) | Missing Core Features & Export (61.5%) |
-| 4 | Cash Cow with Pain | [Chyrpe: Female-Led Dating](https://apps.apple.com/us/app/chyrpe-female-led-dating/id6478389867?uo=4) | Lifestyle | #46 (-4) | 4.02★ (3,702) | Aggressive Paywall & Pricing (59.7%) |
-| 5 | Cash Cow with Pain | [Splitwise](https://apps.apple.com/us/app/splitwise/id458023433?uo=4) | Finance | #26 (+1) | 4.04★ (30,585) | Aggressive Paywall & Pricing (46.7%) |
+| 1 | Breakout Solo / Indie | [SUPAADMIN for Supabase](https://apps.apple.com/us/app/supaadmin-for-supabase/id6768007081?uo=4) | Developer Tools | #34 (+37) | 5.00★ (7) | Solo / Individual Dev |
+| 2 | Breakout Solo / Indie | [Silbo: Daily Language Widgets](https://apps.apple.com/us/app/silbo-daily-language-widgets/id6836857031?uo=4) | Education | #46 | 3.44★ (9) | Solo / Individual Dev |
+| 3 | Breakout Solo / Indie | [Vanta: Local AI & Self-Hosted](https://apps.apple.com/us/app/vanta-local-ai-self-hosted/id6758898098?uo=4) | Developer Tools | #42 (+40) | 4.70★ (10) | Solo / Individual Dev |
+| 4 | Cash Cow with Pain | [Chyrpe: Female-Led Dating](https://apps.apple.com/us/app/chyrpe-female-led-dating/id6478389867?uo=4) | Lifestyle | #42 (+4) | 4.02★ (3,708) | Aggressive Paywall & Pricing (59%) |
+| 5 | Cash Cow with Pain | [Uptime Kuma Manager](https://apps.apple.com/us/app/uptime-kuma-manager/id6446004887?uo=4) | Developer Tools | #78 (+9) | 4.11★ (44) | Aggressive Paywall & Pricing (33.3%) |
 
 ## Run This on Any Competitor in 30 Seconds
 
@@ -32,6 +32,7 @@ Or browse pre-filtered ideas visually with zero login at **[asoapi.dev/discover]
 
 ## Brief Archive
 
+- [2027-01-01 — Daily App Store Breakout & Pain-Point Brief](./reports/2027-01/2027-01-01.md)
 - [2026-12-31 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-31.md)
 - [2026-12-30 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-30.md)
 - [2026-12-29 — Daily App Store Breakout & Pain-Point Brief](./reports/2026-12/2026-12-29.md)
